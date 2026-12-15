@@ -6,19 +6,19 @@
 }
 /* Comment */
 .chroma .c {
-  color: $overlay0;
+  color: $overlay2;
 }
 /* CommentSingle */
 .chroma .c1 {
-  color: $overlay0;
+  color: $overlay2;
 }
 /* CommentHashbang */
 .chroma .ch {
-  color: $overlay0;
+  color: $overlay2;
 }
 /* CommentMultiline */
 .chroma .cm {
-  color: $overlay0;
+  color: $overlay2;
 }
 /* CommentPreproc */
 .chroma .cp {
@@ -30,7 +30,7 @@
 }
 /* CommentSpecial */
 .chroma .cs {
-  color: $overlay0;
+  color: $overlay2;
 }
 /* LiteralStringDelimiter */
 .chroma .dl {
@@ -69,7 +69,7 @@
 }
 /* GenericPrompt */
 .chroma .gp {
-  color: $overlay0;
+  color: $overlay2;
   font-weight: bold;
 }
 /* GenericError */
