@@ -482,8 +482,9 @@ a.ui.ui.ui.grey.label:hover {
   color: $lvl1 !important;
 }
 
-// checkmark & checked toggle knob sit on top of the accent
+// checkmark & checked toggle knob sit on top of the accent (forgejo draws the checkmark with ::after)
 input[type="checkbox"]::before,
+input[type="checkbox"]:checked::after,
 .ui.toggle.checkbox input:checked ~ label::after {
   background: var(--color-primary-contrast);
 }
